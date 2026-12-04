@@ -1,0 +1,20 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated security reports
+report.json
+test_report.json
+
+# VS Code settings
+.vscode/
+
+# Temporary Code Runner files
+tempCodeRunnerFile.py
+
+# macOS
+.DS_Store
+
